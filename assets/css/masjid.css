@@ -1,0 +1,174 @@
+/* Tema Sistem Informasi Pengelolaan Masjid: hijau dan putih, sederhana.
+   File ini hanya mengatur tampilan (dimuat setelah adminlte.css). */
+
+:root,
+[data-bs-theme="light"] {
+  --masjid-hijau: #15803d;
+  --masjid-hijau-tua: #14532d;
+  --masjid-hijau-gelap: #0f3d22;
+  --masjid-hijau-muda: #f0fdf4;
+  --bs-primary: #15803d;
+  --bs-primary-rgb: 21, 128, 61;
+  --bs-link-color: #15803d;
+  --bs-link-color-rgb: 21, 128, 61;
+  --bs-link-hover-color: #14532d;
+  --bs-link-hover-color-rgb: 20, 83, 45;
+  --bs-body-bg: #f6faf7;
+  --bs-tertiary-bg: #f6faf7;
+  --bs-tertiary-bg-rgb: 246, 250, 247;
+}
+
+body {
+  background-color: #f6faf7;
+}
+
+/* ---------- Sidebar ---------- */
+.app-sidebar {
+  background-color: var(--masjid-hijau-tua) !important;
+  --lte-sidebar-hover-bg: rgba(255, 255, 255, 0.12);
+  --lte-sidebar-color: #d1fae5;
+}
+
+.app-sidebar .sidebar-brand {
+  background-color: var(--masjid-hijau-gelap);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.app-sidebar .sidebar-brand .brand-link {
+  color: #ffffff;
+}
+
+.app-sidebar .brand-text {
+  font-weight: 600 !important;
+  font-size: 1.05rem;
+}
+
+.app-sidebar .sidebar-menu .nav-item > .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.app-sidebar .sidebar-menu .nav-link .nav-icon {
+  background-color: transparent !important;
+}
+
+.app-sidebar .sidebar-footer-info {
+  color: #a7f3d0;
+  font-size: 0.8rem;
+}
+
+/* ---------- Header / navbar ---------- */
+.app-header {
+  background-color: #ffffff !important;
+  border-bottom: 3px solid var(--masjid-hijau);
+}
+
+.app-header .nav-link {
+  color: var(--masjid-hijau-tua);
+}
+
+/* ---------- Tombol & kartu ---------- */
+.btn-primary,
+.btn-success {
+  --bs-btn-bg: #15803d;
+  --bs-btn-border-color: #15803d;
+  --bs-btn-hover-bg: #166534;
+  --bs-btn-hover-border-color: #166534;
+  --bs-btn-active-bg: #14532d;
+  --bs-btn-active-border-color: #14532d;
+  --bs-btn-disabled-bg: #15803d;
+  --bs-btn-disabled-border-color: #15803d;
+}
+
+.text-bg-primary {
+  background-color: #15803d !important;
+}
+
+.card {
+  border: 1px solid #d7eadd;
+  box-shadow: none;
+}
+
+.card-header {
+  background-color: #ffffff;
+  border-bottom: 2px solid #d7eadd;
+}
+
+.card-title {
+  color: var(--masjid-hijau-tua);
+  font-weight: 600;
+}
+
+.table > :not(caption) > * > * {
+  vertical-align: middle;
+}
+
+.table thead th,
+.table tr:first-child > th {
+  background-color: var(--masjid-hijau-muda);
+  color: var(--masjid-hijau-tua);
+}
+
+/* ---------- Kotak ringkasan dashboard ---------- */
+.kotak-ringkas {
+  background-color: #ffffff;
+  border: 1px solid #d7eadd;
+  border-left: 5px solid var(--masjid-hijau);
+  border-radius: 0.4rem;
+  padding: 1rem 1.25rem;
+  height: 100%;
+}
+
+.kotak-ringkas .angka {
+  color: var(--masjid-hijau-tua);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.kotak-ringkas .label {
+  color: #4b5b50;
+  font-size: 0.9rem;
+}
+
+.sapaan {
+  background-color: var(--masjid-hijau-muda);
+  border: 1px solid #d7eadd;
+  border-radius: 0.4rem;
+  color: var(--masjid-hijau-tua);
+  padding: 0.9rem 1.25rem;
+}
+
+/* ---------- Halaman login ---------- */
+.login-page {
+  background-color: var(--masjid-hijau-muda) !important;
+}
+
+.login-logo a {
+  color: var(--masjid-hijau-tua);
+}
+
+.login-logo small {
+  display: block;
+  font-size: 0.45em;
+  font-weight: 400;
+  color: #4b5b50;
+}
+
+.login-box .card {
+  border-top: 4px solid var(--masjid-hijau);
+}
+
+/* ---------- Footer ---------- */
+.app-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #d7eadd;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 575.98px) {
+  .kotak-ringkas .angka {
+    font-size: 1.4rem;
+  }
+}
